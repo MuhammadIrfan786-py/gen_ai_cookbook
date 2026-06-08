@@ -1,0 +1,247 @@
+# ============================================
+# COOKBOOK AI PROJECT - .gitignore
+# ============================================
+
+# ==========================================
+# SENSITIVE & PRIVATE FILES (CRITICAL!)
+# ==========================================
+# API Keys and Environment Variables
+.env
+.env.local
+.env.production
+*.env
+**/*.env
+
+# API Key files
+*api_key*
+*API_KEY*
+gemini_api_key.txt
+secrets.py
+config.py
+
+# ==========================================
+# DATASETS & DATA FILES
+# ==========================================
+# Ignore entire data folder
+data/
+data/*
+data/**/*
+
+# Raw datasets (anywhere in project)
+*.csv
+*.json
+*.xlsx
+*.xls
+recipes.csv
+cleaned_recipes.csv
+food.com*
+RAW_*.csv
+
+# Exclude specific data files
+recipe_chunks.json
+recipe_embeddings.pkl
+recipe_embeddings_metadata.json
+
+# ==========================================
+# VECTOR DATABASE & EMBEDDINGS
+# ==========================================
+# ChromaDB files
+chroma_db/
+*.chroma
+chroma/
+
+# Vector embeddings
+*.pkl
+*.pickle
+embeddings/
+vectors/
+
+# ==========================================
+# PYTHON
+# ==========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ==========================================
+# MACHINE LEARNING / MODELS
+# ==========================================
+# Model files
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+models/
+checkpoints/
+saved_models/
+
+# Hugging Face cache
+.cache/
+huggingface/
+transformers_cache/
+
+# ==========================================
+# LOGS & TEMPORARY FILES
+# ==========================================
+# Log files
+*.log
+logs/
+*.out
+*.err
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==========================================
+# DOCUMENTATION BUILD FILES
+# ==========================================
+docs/_build/
+site/
+
+# ==========================================
+# BACKUP FILES
+# ==========================================
+*.bak
+*.backup
+*_backup
+backup/
+
+# ==========================================
+# LARGE FILES (Optional - uncomment if needed)
+# ==========================================
+# Uncomment to ignore all files larger than 100MB
+# (GitHub has 100MB file size limit)
+# *.zip
+# *.tar.gz
+# *.rar
+# *.7z
+
+# ==========================================
+# PROJECT-SPECIFIC
+# ==========================================
+# Notebooks with sensitive outputs
+notebooks/*_private.ipynb
+notebooks/*_test.ipynb
+
+# Test data
+test_data/
+sample_data/
+experimental/
+
+# Personal notes
+notes.txt
+TODO.txt
+personal_notes.md
+
+# Screenshots with sensitive info
+screenshots/
+images/personal/

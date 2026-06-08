@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+fastapi
+uvicorn
+streamlit
+langchain-google-genai
+sentence-transformers
+tqdm
+chromadb
+langchain
+langchain-google-genai
+langchain-community
+google-generativeai 
+python-multipart
